@@ -1,10 +1,7 @@
-<script setup>
-</script>
+<script setup></script>
 
 <template>
-  <router-view />
+    <router-view />
 </template>
 
-<style scoped>
-/* You can add any global styles here */
-</style>
+<style scoped></style>
